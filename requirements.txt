@@ -1,0 +1,13 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+langchain>=0.3.0
+langchain-classic>=1.0.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+faiss-cpu>=1.8.0
+pypdf>=4.3.0
+transformers>=4.44.0
+torch>=2.11.0
+langdetect>=1.0.9
+python-dotenv>=1.0.1
+tiktoken>=0.7.0

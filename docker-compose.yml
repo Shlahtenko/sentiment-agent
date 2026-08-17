@@ -1,0 +1,14 @@
+services:
+  agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: student-agent:latest
+    container_name: student-agent
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    stdin_open: true
+    tty: true

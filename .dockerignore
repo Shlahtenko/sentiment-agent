@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git
+.gitignore
+.env
+.venv
+venv/
+*.egg-info/
+.idea/
+.pytest_cache/
+.mypy_cache/
+data/faiss_index/
+*.log
